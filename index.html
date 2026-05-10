@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Match the numbers</title>
+   </head>
+   <style>
+      body,
+      html {
+         height: 100%;
+         margin: 0;
+      }
+      body {
+         display: grid;
+         place-content: center;
+      }
+      h2,
+      p {
+         font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      .index {
+         display: flex;
+         flex-direction: column;
+         gap: 2px;
+      }
+
+      .row {
+         display: flex;
+         gap: 2px;
+      }
+      .column {
+         width: 50px;
+         aspect-ratio: 1/1;
+         display: grid;
+         place-content: center;
+         user-select: none;
+      }
+
+      [data-active="true"] {
+         outline: 2px solid black;
+      }
+   </style>
+   <body>
+      <h2>Match the numbers</h2>
+      <p>Match matching numbers to compound</p>
+      <div class="index">
+         <div class="row">
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+         </div>
+         <div class="row">
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+         </div>
+         <div class="row">
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+         </div>
+         <div class="row">
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+         </div>
+         <div class="row">
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+            <div class="column"></div>
+         </div>
+      </div>
+      <script src="./index.js"></script>
+   </body>
+</html>
